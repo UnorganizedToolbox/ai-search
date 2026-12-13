@@ -5,7 +5,7 @@
   "description": "Gemini / Claude / ChatGPT で ?s=... を付けて開くと、その文を自動送信する。",
   "browser_specific_settings": {
     "gecko": {
-      "id": "ai-search@UnorganizedToolbox",
+      "id": "ai-search-autosend@UnorganizedToolbox",
       "strict_min_version": "115.0",
       "data_collection_permissions": {
         "required": [
