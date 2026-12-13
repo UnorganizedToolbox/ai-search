@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "AI Chat Query Autosend",
+  "version": "0.1.0",
+  "description": "Gemini / Claude / ChatGPT で ?s=... を付けて開くと、その文を自動送信する。",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "ai-search@UnorganizedToolbox",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://gemini.google.com/*",
+        "https://claude.ai/*",
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}
